@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Madalê Gelato Artesanal | Marília</title>
+<meta name="description" content="Gelato artesanal em Marília. Veja a vitrine, monte seu pedido e chame no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,800;1,6..12,400&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--rosa:#F4A8C0;--forte:#E0407F;--verde:#123B2E;--verde2:#1c5a45;--cas:#E8B96A;--creme:#FFF1F4;--tx:#2a1620;--m:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--tx);background:var(--creme);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Chonburi',serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{position:relative}
+.sec{padding:64px 0}
+.eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;font-weight:800;text-decoration:none;font-size:1rem;background:var(--verde);color:#fff;border:2px solid var(--verde)}
+.btn.claro{background:#fff;color:var(--verde);border-color:#fff}
+.btn.contorno{background:transparent;color:inherit;border-color:currentColor}
+/* toldo: festão que separa seções */
+.toldo{height:26px;background:radial-gradient(circle at 50% 100%,var(--c) 0 12px,transparent 12.5px) 0 0/26px 26px repeat-x}
+.toldo.verde{--c:var(--verde)}.toldo.rosa{--c:var(--forte)}.toldo.creme{--c:var(--creme)}
+/* TOPO */
+.topo{background:var(--forte);color:#fff;overflow:hidden}
+.topo .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:0}
+.marca{font-family:'Yellowtail',cursive;font-size:clamp(4.6rem,24vw,9rem);line-height:.9;color:var(--creme);padding-top:34px;letter-spacing:.01em}
+.marca small{display:block;font-family:'Nunito Sans';font-weight:800;font-size:.17em;letter-spacing:.3em;text-transform:uppercase;color:var(--cas);margin-top:6px}
+.topo h1{font-size:clamp(1.9rem,8.4vw,3.4rem);margin:22px 0 14px;max-width:15ch}
+.topo p.l{max-width:46ch;font-size:1.08rem;margin-bottom:24px;color:#ffe6ee}
+.topo .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.topo .foto{margin:0 calc(var(--m)*-1)}
+.topo .foto img{width:100%;aspect-ratio:12/5.2;object-fit:cover}
+.faixa{background:var(--verde);color:var(--creme);padding:16px 0;overflow:hidden}
+.faixa ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+.faixa li b{color:var(--cas)}
+/* VITRINE */
+.vitrine{background:var(--creme)}
+.vitrine h2,.loja h2,.balcao h2,.gal h2,.aval h2,.pedido h2,.duv h2,.onde h2{font-size:clamp(1.9rem,7vw,3rem);margin-bottom:12px}
+.vitrine .sub{max-width:52ch;margin-bottom:30px;color:#5a3a46}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:2px solid var(--verde);border-radius:4px 4px 18px 18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:3/4}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.15rem;color:var(--verde)}
+.card p{font-size:.92rem;color:#5a3a46;flex:1}
+.card .btn{min-height:46px;padding:0 14px;font-size:.92rem;background:var(--forte);border-color:var(--forte);margin-top:6px}
+.card.larga{grid-column:1/-1}
+.card.larga .pic{aspect-ratio:16/10}
+/* LOJA */
+.loja{background:var(--verde);color:var(--creme)}
+.loja .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.loja .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.loja p{max-width:50ch;margin-bottom:14px;color:#d9ece3}
+.loja .eyebrow{color:var(--cas)}
+.loja .mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.loja .mini div{border-top:3px solid var(--rosa);padding-top:10px;font-size:.95rem}
+.loja .mini b{display:block;font-family:'Chonburi';font-weight:400;font-size:1.6rem;color:var(--rosa)}
+/* BALCAO */
+.balcao{background:var(--rosa);color:var(--verde)}
+.balcao .pic img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;border:3px solid var(--verde)}
+.balcao .frase{font-family:'Chonburi';font-size:clamp(1.5rem,6vw,2.6rem);line-height:1.2;margin:30px 0 24px;max-width:26ch}
+.balcao .par{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.balcao .par img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+/* GALERIA */
+.gal{background:var(--creme)}
+.mosaico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.mosaico .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.mosaico .alta .pic img{aspect-ratio:3/4}
+.mosaico .alta{grid-row:span 2}
+.mosaico .larga{grid-column:span 2}.mosaico .larga .pic img{aspect-ratio:2/1}
+.mosaico .alta .pic,.mosaico .alta .pic img{height:100%}
+/* AVALIACOES */
+.aval{background:var(--forte);color:#fff}
+.aval .nota{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+.aval .nota b{font-family:'Chonburi';font-weight:400;font-size:clamp(4.5rem,22vw,8rem);line-height:.9;color:var(--cas)}
+.aval .nota span{font-weight:800;max-width:14ch;line-height:1.25}
+.aval .cit{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.aval blockquote{background:var(--creme);color:var(--tx);padding:24px 22px;border-radius:4px 4px 22px 4px;font-size:1.1rem}
+.aval blockquote cite{display:block;margin-top:14px;font-style:normal;font-weight:800;color:var(--verde);font-size:.9rem}
+.aval .est{color:var(--forte);letter-spacing:.2em;font-size:1rem;margin-bottom:8px}
+/* PEDIDO */
+.pedido{background:var(--verde);color:var(--creme)}
+.pedido .lead{max-width:50ch;margin-bottom:26px;color:#d9ece3}
+.pedido form{background:var(--creme);color:var(--tx);padding:26px 20px;border-radius:4px 4px 26px 26px;max-width:640px}
+.pedido fieldset{border:0}
+.pedido legend{font-family:'Chonburi';font-size:1.3rem;color:var(--verde);margin-bottom:12px}
+.pedido fieldset{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pedido legend{grid-column:1/-1}
+.pedido fieldset label{display:flex;align-items:center;padding:10px 14px;border:2px solid var(--verde);border-radius:4px;font-weight:800;background:#fff}
+.pedido label:has(:checked){background:var(--forte);border-color:var(--forte);color:#fff}
+.pedido label:has(:focus-visible){outline:3px solid var(--cas);outline-offset:2px}
+.pedido form>label{display:block;font-weight:800;margin:20px 0 8px}
+.pedido input[type=text]{border:2px solid var(--verde);border-radius:4px;padding:0 14px;background:#fff;font-family:inherit}
+.pedido [data-msg]{margin:18px 0;padding:14px;background:#fff;border-left:5px solid var(--rosa);font-size:.98rem}
+.pedido .btn{width:100%;background:var(--forte);border-color:var(--forte)}
+/* DUVIDAS */
+.duv{background:var(--creme)}
+.duv details{border-bottom:2px solid var(--verde);max-width:760px}
+.duv summary{font-weight:800;font-size:1.08rem;padding:14px 0;color:var(--verde)}
+.duv details p{padding:0 0 18px;color:#5a3a46;max-width:60ch}
+/* ONDE */
+.onde{background:var(--rosa);color:var(--verde)}
+.onde .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.onde dl{display:grid;grid-template-columns:auto 1fr;gap:0}
+.onde dt,.onde dd{padding:11px 0;border-bottom:2px solid rgba(18,59,46,.25)}
+.onde dt{font-weight:800;padding-right:18px}
+.onde .end{font-size:1.15rem;margin:10px 0 22px}
+.rodape{background:var(--verde);color:#9fc4b4;padding:34px 0 40px;font-size:.9rem;text-align:center}
+.rodape .marca{font-size:3.2rem;padding:0;color:var(--rosa)}
+/* botao fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.25);background:var(--verde);border-color:var(--cas);color:#fff}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ :root{--m:40px}
+ body{padding-bottom:0;font-size:18px}
+ .fixo{display:none}
+ .sec{padding:96px 0}
+ .topo .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:end;column-gap:40px;padding-bottom:0}
+ .topo .txt{padding-bottom:70px}
+ .topo .foto{margin:0;align-self:end}
+ .topo .foto img{aspect-ratio:4/5;object-position:32% 50%}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+ .card.larga{grid-column:span 1}.card.larga .pic{aspect-ratio:3/4}
+ .loja .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}
+ .balcao .par{grid-template-columns:1fr 1fr}
+ .mosaico{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .aval .cit{grid-template-columns:1fr 1fr}
+ .onde .wrap{grid-template-columns:1fr 1fr}
+}
+@media(max-width:899px){.rodape{padding-bottom:110px}}
+/* contraste 2026-12-20 */.topo .marca small{color:#fff}.aval .eyebrow{color:#fff!important}
+</style>
+</head>
+<body>
+
+<header class="topo">
+ <div class="wrap">
+  <div class="txt">
+   <div class="marca" data-abre="0">Madalê<small>Gelato artesanal</small></div>
+   <h1 data-abre="1">Gelato cremoso, mesa na sombra e um coração no café.</h1>
+   <p class="l" data-abre="2">Casquinhas, taças e a vitrine cheia de sabores, em Marília. Escolha o que quer e mande o pedido pelo WhatsApp.</p>
+   <div class="acoes" data-cta-topo data-abre="3">
+    <a class="btn claro" data-btn href="#pedido">Montar meu pedido</a>
+    <a class="btn contorno" data-btn href="#vitrine">Ver a vitrine</a>
+   </div>
+  </div>
+  <div class="foto" data-abre="4"><img src="img/fachada.jpg" width="1200" height="478" alt="Fachada rosa da Madalê com letreiro e guarda-sóis verdes"></div>
+ </div>
+</header>
+<div class="faixa"><div class="wrap"><ul>
+ <li><b>4,7</b> no Google</li><li><b>2.053</b> avaliações</li><li>Aberto todos os dias</li><li>Marília - SP</li>
+</ul></div></div>
+
+<section class="vitrine sec" id="vitrine">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--forte)">A vitrine</p>
+  <h2>Escolha o seu</h2>
+  <p class="sub">Toque em pedir e a conversa já abre no WhatsApp com a mensagem pronta. Valores e sabores do dia a gente combina por lá.</p>
+  <div class="cards">
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/casquinha.jpg" width="1400" height="1250" alt="Casquinha com gelato de chocolate e frutas vermelhas" loading="lazy"></div><div class="t"><h3>Casquinha</h3><p>Duas bolas na casquinha crocante, do jeito clássico.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514998068843?text=Oi%2C%20Madal%C3%AA!%20Vim%20pelo%20site%20e%20quero%20uma%20casquinha.%20Quais%20sabores%20tem%20hoje%3F">Pedir casquinha</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/trio.jpg" width="820" height="462" alt="Três casquinhas de gelato em garrafinhas com ráfia" loading="lazy" style="object-position:50% 50%"></div><div class="t"><h3>Casquinhas em trio</h3><p>Para dividir ou para não escolher só um sabor.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514998068843?text=Oi%2C%20Madal%C3%AA!%20Vim%20pelo%20site%20e%20quero%20um%20trio%20de%20casquinhas.%20Quais%20sabores%20tem%20hoje%3F">Pedir o trio</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/taca.jpg" width="1400" height="1500" alt="Taça com brownie, gelato, morangos e casquinha" loading="lazy"></div><div class="t"><h3>Taça com brownie</h3><p>Brownie, gelato, morangos, calda e a casquinha em pé.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514998068843?text=Oi%2C%20Madal%C3%AA!%20Vim%20pelo%20site%20e%20quero%20a%20ta%C3%A7a%20com%20brownie.%20Qual%20o%20valor%3F">Pedir a taça</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/cafe-perto.jpg" width="800" height="700" alt="Xícara rosa com chocolate e coração de marshmallow" loading="lazy" style="object-position:50% 50%"></div><div class="t"><h3>Xícara com coração</h3><p>Chocolate quente na xícara rosa, com bolacha e coração.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514998068843?text=Oi%2C%20Madal%C3%AA!%20Vim%20pelo%20site%20e%20quero%20a%20x%C3%ADcara%20com%20cora%C3%A7%C3%A3o.%20Qual%20o%20valor%3F">Pedir a xícara</a></div></article>
+   <article class="card larga" data-entra="foto"><div class="pic"><img src="img/vitrine-perto.jpg" width="900" height="700" alt="Cubas de gelato na vitrine com plaquinhas de sabor" loading="lazy"></div><div class="t"><h3>Sabores da vitrine</h3><p>Chocolate, doce de leite, frutas vermelhas, castanhas e mais. Pergunte o que chegou hoje.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514998068843?text=Oi%2C%20Madal%C3%AA!%20Vim%20pelo%20site%20e%20quero%20saber%20os%20sabores%20de%20hoje.">Ver sabores de hoje</a></div></article>
+  </div>
+ </div>
+</section>
+<div class="toldo verde" style="background-color:var(--creme)"></div>
+
+<section class="loja sec">
+ <div class="wrap">
+  <div class="pic" data-entra="foto"><img src="img/letreiro.jpg" width="1200" height="560" alt="Letreiro Madalê Gelato Artesanal na fachada rosa" loading="lazy" style="aspect-ratio:4/3;object-position:30% 50%"></div>
+  <div>
+   <p class="eyebrow">A casa</p>
+   <h2>Rosa na fachada, verde nos guarda-sóis</h2>
+   <p>A Madalê fica na Rua Antônio Barbosa Júnior, no Jardim Tangara. É só procurar a fachada rosa com o letreiro escrito à mão.</p>
+   <p>Tem varanda com mesas e guarda-sóis para tomar o gelato sem pressa.</p>
+   <div class="mini"><div><b>4,7</b>nota no Google</div><div><b>2.053</b>pessoas avaliaram</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="balcao sec">
+ <div class="wrap">
+  <p class="eyebrow">O balcão</p>
+  <h2>Cada cuba, uma plaquinha</h2>
+  <div class="par">
+   <div class="pic" data-entra="foto"><img src="img/flow-vitrine.jpg" width="1400" height="1050" alt="Vitrine refrigerada com cubas de gelato" loading="lazy"></div>
+   <div class="pic" data-entra="foto"><img src="img/flow-cones.jpg" width="1200" height="900" alt="Casquinhas de gelato em garrafinhas" loading="lazy"></div>
+  </div>
+  <p class="frase" data-palavras>Gelato de verdade tem textura de gelato: cremoso, leve e com gosto de quem foi feito com calma.</p>
+  <a class="btn" data-btn href="#pedido">Montar meu pedido</a>
+ </div>
+</section>
+
+<section class="gal sec">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--forte)">Galeria</p>
+  <h2>De pertinho</h2>
+  <div class="mosaico">
+   <div class="alta" data-entra="foto"><div class="pic"><img src="img/taca.jpg" width="1400" height="1500" alt="Taça com brownie e morangos" loading="lazy"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/flow-cafe.jpg" width="1200" height="1200" alt="Xícara de chocolate com coração" loading="lazy"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/casquinha.jpg" width="1400" height="1250" alt="Casquinha de gelato" loading="lazy"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/trio.jpg" width="820" height="462" alt="Trio de casquinhas" loading="lazy"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/cafe.jpg" width="1400" height="1050" alt="Bandeja com chocolate quente e bolacha" loading="lazy"></div></div>
+   <div class="larga" data-entra="foto"><div class="pic"><img src="img/flow-taca.jpg" width="1200" height="1200" alt="Taça de gelato com brownie" loading="lazy"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="aval sec">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--cas)">Quem já provou</p>
+  <div class="nota"><b>4,7</b><span>nota no Google, de 2.053 avaliações</span></div>
+  <div class="cit">
+   <blockquote data-entra="sobe"><div class="est" aria-hidden="true">★★★★★</div>Um dos melhores gelatos que já provei, todos os sabores muito bons.<cite>Ana C., no Google</cite></blockquote>
+   <blockquote data-entra="sobe"><div class="est" aria-hidden="true">★★★★★</div>Amei a experiência e quero experimentar todos sabores!<cite>Mih, no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+<div class="toldo verde" style="background-color:var(--forte)"></div>
+
+<section class="pedido sec" id="pedido">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--cas)">Monte o pedido</p>
+  <h2>Diga o que quer, a gente responde</h2>
+  <p class="lead">Marque o que você quer, escreva um detalhe se precisar e toque em enviar. A mensagem sai pronta no WhatsApp.</p>
+  <form data-pedido="5514998068843" data-oi="Oi, Madalê! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais sabores tem hoje e qual o valor?">
+   <fieldset><legend>O que vai hoje?</legend>
+    <label><input type="checkbox" value="uma casquinha" checked>Casquinha</label>
+    <label><input type="checkbox" value="um trio de casquinhas">Trio de casquinhas</label>
+    <label><input type="checkbox" value="uma taça com brownie">Taça com brownie</label>
+    <label><input type="checkbox" value="uma xícara com coração">Xícara com coração</label>
+    <label><input type="checkbox" value="gelato da vitrine">Gelato da vitrine</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Quantas pessoas, sabor preferido">
+   <p data-msg aria-live="polite">Oi, Madalê! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5514998068843" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv sec">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--forte)">Dúvidas</p>
+  <h2>O que perguntam antes de vir</h2>
+  <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp da Madalê com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp. Pergunte pelo item que você quer.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp se a entrega chega até você.</p></details>
+  <details><summary>Qual o horário?</summary><p>Segunda a quarta, das 12h30 às 22h. De quinta a domingo, das 12h às 23h.</p></details>
+  <details><summary>Dá para sentar e comer aí?</summary><p>Dá. Tem varanda com mesas e guarda-sóis, como nas fotos. Fica na Rua Antônio Barbosa Júnior, 30, Jardim Tangara.</p></details>
+  <details><summary>Quais sabores tem hoje?</summary><p>Os sabores mudam. Pergunte no WhatsApp o que está na vitrine.</p></details>
+ </div>
+</section>
+
+<section class="onde sec">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Onde e quando</p>
+   <h2>Venha tomar o seu</h2>
+   <p class="end">R. Antônio Barbosa Júnior, 30<br>Jardim Tangara, Marília - SP<br>CEP 17516-024</p>
+   <a class="btn" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=8223499283946084289">Abrir no Google Maps</a>
+  </div>
+  <dl>
+   <dt>Segunda</dt><dd>12h30 às 22h</dd>
+   <dt>Terça</dt><dd>12h30 às 22h</dd>
+   <dt>Quarta</dt><dd>12h30 às 22h</dd>
+   <dt>Quinta</dt><dd>12h às 23h</dd>
+   <dt>Sexta</dt><dd>12h às 23h</dd>
+   <dt>Sábado</dt><dd>12h às 23h</dd>
+   <dt>Domingo</dt><dd>12h às 23h</dd>
+  </dl>
+ </div>
+</section>
+
+<footer class="rodape"><div class="marca">Madalê</div><p>Gelato artesanal · Marília - SP</p></footer>
+
+<a class="btn fixo" data-btn target="_blank" rel="noopener" href="#pedido">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>innerHeight*.8)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
